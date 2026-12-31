@@ -1,5 +1,7 @@
 # MyChess
 
+Live at https://mychess-seven.vercel.app. Every push to `main` is deployed there by Vercel.
+
 Chess training site: opening lessons, an explain mode, play against Stockfish, a review of chess.com games and puzzles made from your own mistakes.
 
 - `site/` is the whole site, plain HTML, CSS and JavaScript.
