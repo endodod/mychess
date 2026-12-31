@@ -1,0 +1,1 @@
+{"framework":null,"installCommand":"npm install --ignore-scripts","buildCommand":"node build.cjs","outputDirectory":"public","rewrites":[{"source":"/cc/:path*","destination":"https://api.chess.com/pub/:path*"}]}

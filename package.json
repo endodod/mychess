@@ -1,0 +1,1 @@
+{"name":"mychess","private":true,"license":"GPL-3.0-or-later","scripts":{"build":"node build.cjs"},"dependencies":{"stockfish":"18.0.8"}}
